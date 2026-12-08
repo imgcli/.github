@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://imgcli.com">
-    <img src="./banner.png" alt="Imgcli — Premium Visual Assets for AI Agents" width="100%" />
+    <img src="./banner.png" alt="Imgcli - Premium Visual Assets for AI Agents" width="100%" />
   </a>
 </p>
 
